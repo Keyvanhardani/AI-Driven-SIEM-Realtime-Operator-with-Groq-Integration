@@ -62,5 +62,13 @@ This project is an AI-powered Security Information and Event Management (SIEM) s
 - **Customizable API**: Integrate with Groq to leverage high-performance AI analysis.
 
 ## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
-```
+
+Copyright (c) 2024-2026 Keyvan Hardani ([Hardani](https://hardani.de)), Munich.
+
+Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), see [LICENSE](LICENSE).
+Non-commercial use and unchanged redistribution with attribution are permitted. Commercial use and the
+distribution of modified versions require a written licence: [hardani.de/kontakt](https://hardani.de/kontakt/).
+
+This licence applies from 3 December 2026. Earlier versions were published under CC0 1.0 and remain
+available under those terms to anyone who obtained them.
+
